@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+joblib
+google-generativeai
+python-dotenv
+pypdf2
+firebase-admin
+google-cloud-firestore
+Pillow
+matplotlib
+seaborn
+lime

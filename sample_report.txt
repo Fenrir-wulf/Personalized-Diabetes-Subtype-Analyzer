@@ -1,0 +1,15 @@
+Patient Name: John Doe
+Age: 60 Sex: Male
+Patient reports increased thirst (polydipsia) and frequent urination (polyuria) over the past few months.
+Notes recent unintentional weight loss and feelings of general weakness. Denies excessive hunger.
+No visual blurring or itching reported. Some irritability noted.
+Physical Exam:
+- Height: 175cm, Weight: 95kg (BMI indicates Obesity)
+- No signs of genital thrush.
+- Some muscle stiffness in lower back.
+- Mild hair loss noted (Alopecia).
+- No signs of partial paresis or delayed healing.
+Past Medical History: Hypertension.
+Current Vitals: BP 140/90.
+Lab Results: Glucose 180 mg/dL. HbA1c 7.5%.
+Assessment: Symptoms highly suggestive of Type 2 Diabetes. Recommend further testing.

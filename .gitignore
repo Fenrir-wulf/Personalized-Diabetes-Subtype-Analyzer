@@ -1,0 +1,18 @@
+Python cache
+
+pycache/
+*.pyc
+
+Secret Files
+
+.env
+firebase_creds.json
+
+Uploads
+
+Do not commit user-uploaded files or generated images
+
+uploads/
+explanation.png
+explanation_error.png
+explanation_skipped.png
